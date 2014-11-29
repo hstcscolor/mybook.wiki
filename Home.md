@@ -4,3 +4,6 @@ libgdx作者的blog [http://www.badlogicgames.com/wordpress/](http://www.badlogi
 
 erlnag
 [https://erlangcentral.org/](https://erlangcentral.org/)
+
+语言运行速度的比较
+[http://benchmarksgame.alioth.debian.org/](http://benchmarksgame.alioth.debian.org/)
