@@ -9,3 +9,6 @@ erlnag
 
 语言运行速度的比较
 [http://benchmarksgame.alioth.debian.org/](http://benchmarksgame.alioth.debian.org/)
+
+教程
+[http://www.tutorialspoint.com/](http://www.tutorialspoint.com/)
