@@ -7,6 +7,8 @@ erlnag
 
 [https://www.erlang-solutions.com](https://www.erlang-solutions.com)
 
+[http://jixiuf.github.io/erlang](http://jixiuf.github.io/erlang)
+
 语言运行速度的比较
 [http://benchmarksgame.alioth.debian.org/](http://benchmarksgame.alioth.debian.org/)
 
