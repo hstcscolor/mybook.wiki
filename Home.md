@@ -18,3 +18,5 @@ erlnag
 ces
 http://entity-systems.wikidot.com/
 http://www.dataorienteddesign.com/dodmain/
+
+http://gameprogrammingpatterns.com/
